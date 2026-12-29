@@ -1,0 +1,381 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090d20">
+<meta name="description" content="Read the official Privacy Policy of Color Sort Journey by Nitin Ji.">
+<title>Privacy Policy | Color Sort Journey</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --bg: #090d20;
+  --card: rgba(255,255,255,.055);
+  --border: rgba(255,255,255,.11);
+  --text: #f2f3ff;
+  --muted: #a7acc7;
+  --purple: #9b70ff;
+  --blue: #51baff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.8;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background:
+    radial-gradient(ellipse at 15% 10%, rgba(117,68,255,.23), transparent 42%),
+    radial-gradient(ellipse at 90% 35%, rgba(0,166,255,.15), transparent 40%),
+    radial-gradient(ellipse at 50% 100%, rgba(117,68,255,.12), transparent 45%);
+}
+
+.glow {
+  position: fixed;
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  filter: blur(100px);
+  opacity: .15;
+  pointer-events: none;
+  z-index: -1;
+  background: #8658ff;
+  top: 30%;
+  left: -150px;
+}
+
+.container {
+  width: min(920px, 92%);
+  margin: auto;
+}
+
+header {
+  padding: 24px 0;
+  border-bottom: 1px solid var(--border);
+  background: rgba(9,13,32,.7);
+  backdrop-filter: blur(15px);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 700;
+  font-size: 17px;
+}
+
+.logo {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  font-size: 23px;
+  background: linear-gradient(135deg,#8057ff,#28baff);
+  box-shadow: 0 0 25px rgba(127,91,255,.4);
+}
+
+.nav-tag {
+  color: #c4b4ff;
+  border: 1px solid rgba(155,112,255,.35);
+  padding: 6px 13px;
+  border-radius: 30px;
+  font-size: 12px;
+}
+
+.hero {
+  text-align: center;
+  padding: 85px 0 55px;
+}
+
+.eyebrow {
+  display: inline-block;
+  color: #c6adff;
+  background: rgba(155,112,255,.12);
+  border: 1px solid rgba(155,112,255,.3);
+  padding: 7px 17px;
+  border-radius: 30px;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+}
+
+.hero h1 {
+  font-size: clamp(37px,7vw,65px);
+  line-height: 1.12;
+  letter-spacing: -2px;
+  font-weight: 800;
+}
+
+.gradient {
+  background: linear-gradient(100deg,#ad85ff,#61c9ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.hero p {
+  max-width: 610px;
+  margin: 20px auto 0;
+  color: var(--muted);
+  font-size: 16px;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.meta span {
+  padding: 9px 15px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: rgba(255,255,255,.04);
+  font-size: 12px;
+  color: #d4d7ed;
+}
+
+.content {
+  padding-bottom: 70px;
+}
+
+.card {
+  position: relative;
+  padding: 28px;
+  margin-bottom: 17px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  border-radius: 20px;
+  backdrop-filter: blur(12px);
+  transition: .25s ease;
+}
+
+.card:hover {
+  border-color: rgba(155,112,255,.45);
+  transform: translateY(-2px);
+  background: rgba(255,255,255,.075);
+}
+
+.card h2 {
+  font-size: 19px;
+  margin-bottom: 13px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #e8e2ff;
+}
+
+.icon {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 12px;
+  background: linear-gradient(135deg,rgba(151,106,255,.25),rgba(66,185,255,.16));
+  font-size: 18px;
+}
+
+.card p {
+  color: #b8bfd8;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.card a {
+  color: #7ccaff;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.card a:hover { text-decoration: underline; }
+
+.contact {
+  text-align: center;
+  padding: 35px 25px;
+  border-radius: 23px;
+  margin-top: 28px;
+  background: linear-gradient(135deg,rgba(133,86,255,.19),rgba(43,170,255,.12));
+  border: 1px solid rgba(153,130,255,.3);
+}
+
+.contact h2 {
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.contact p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.contact a {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 23px;
+  border-radius: 12px;
+  background: linear-gradient(100deg,#885cff,#299fff);
+  color: white;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 8px 25px rgba(94,104,255,.25);
+}
+
+footer {
+  border-top: 1px solid var(--border);
+  text-align: center;
+  padding: 30px 15px 40px;
+  color: #858ba9;
+  font-size: 12px;
+}
+
+footer strong { color: #c3b3ff; }
+
+@media(max-width:600px) {
+  .hero { padding: 65px 0 40px; }
+  .hero h1 { letter-spacing: -1px; }
+  .card { padding: 21px; border-radius: 16px; }
+  .card h2 { font-size: 17px; }
+  .card p { font-size: 13px; }
+  .nav-tag { font-size: 10px; }
+}
+</style>
+</head>
+
+<body>
+<div class="glow"></div>
+
+<header>
+  <div class="container nav">
+    <div class="brand">
+      <div class="logo">🎨</div>
+      <span>Color Sort Journey</span>
+    </div>
+    <div class="nav-tag">OFFICIAL POLICY</div>
+  </div>
+</header>
+
+<section class="hero container">
+  <div class="eyebrow">✦ Transparency & Trust</div>
+  <h1>Your Privacy,<br><span class="gradient">Our Priority.</span></h1>
+  <p>
+    We believe in keeping things simple and transparent.
+    Learn how Color Sort Journey handles your information
+    while you enjoy your puzzle adventure.
+  </p>
+  <div class="meta">
+    <span>📅 Effective: 29 December 2026</span>
+    <span>👤 Developer: Nitin Ji</span>
+  </div>
+</section>
+
+<main class="container content">
+
+<section class="card">
+<h2><span class="icon">🎮</span> What This App Is</h2>
+<p>Color Sort Journey is a puzzle game that needs an internet connection. It has no accounts and no sign-up.</p>
+<p>To confirm you are online, the app regularly contacts our connection-check server (hosted on Cloudflare). The request carries your IP address (as every internet request does), the app identifier and a random number. Our server code does not store them; Cloudflare may process them to deliver and protect the service.</p>
+</section>
+
+<section class="card">
+<h2><span class="icon">📱</span> Information Stored on Your Device</h2>
+<p>Your game progress (levels, stars, coins, gems, settings, daily-reward streak) is saved <strong>only on your device</strong>. We do not receive it.</p>
+<p>If you uninstall the app or clear its data, this progress is deleted from the device. If Android backup is turned on, your Google account may keep a copy and bring it back when you reinstall or change phones.</p>
+</section>
+
+<section class="card">
+<h2><span class="icon">📢</span> Advertising</h2>
+<p>The app shows ads using <strong>Google AdMob</strong> (the Google Mobile Ads SDK): short ads between some levels, and optional rewarded ads that you can choose to watch for extra help (a hint, an undo, an extra heart, or a doubled daily reward).</p>
+<p>To show and measure ads, prevent fraud and provide analytics, the Google Mobile Ads SDK automatically collects and shares with Google data such as your device’s IP address (which may be used to estimate your general location), how you interact with ads and the app, diagnostic information about the app’s performance, and device identifiers such as the Android advertising ID and app set ID. This data is sent to Google over an encrypted connection. We do not receive your personal information from this process.</p>
+<p>Where required (for example in the EEA and the UK), you are asked for consent before personalized ads are shown, and you can change your choice later. Ads are limited to a general-audience content rating.</p>
+<p>You can reset your advertising ID or opt out of ad personalization in Android Settings → Privacy → Ads.</p>
+<p>Learn more: <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google Ads Policy</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
+</section>
+
+<section class="card">
+<h2><span class="icon">🔔</span> Notifications</h2>
+<p>If you allow it, the app schedules a local daily reminder on your device. No notification data leaves your device. You can turn it off in Android settings.</p>
+</section>
+
+<section class="card">
+<h2><span class="icon">⭐</span> In-App Review Prompt</h2>
+<p>After you have played for a while, the app may ask whether you would like to rate it. This uses Google Play’s own review dialog; we do not receive any information from it beyond what you choose to publish in your Play review.</p>
+</section>
+
+<section class="card">
+<h2><span class="icon">🔗</span> Sharing</h2>
+<p>“Share Game” opens your phone’s share menu with a link to the game. We do not receive who you share it with.</p>
+</section>
+
+<section class="card">
+<h2><span class="icon">🛠️</span> Diagnostics</h2>
+<p>The app keeps a small error and event log <strong>locally on your device</strong> to help fix bugs. It is not sent anywhere.</p>
+</section>
+
+<section class="card">
+<h2><span class="icon">🧒</span> Children</h2>
+<p>This app is not intended for children under 13. We do not knowingly collect personal information from children.</p>
+</section>
+
+<section class="card">
+<h2><span class="icon">⚙️</span> Your Choices</h2>
+<p>You can reset your Android advertising ID or opt out of personalized ads in Android Settings → Privacy → Ads. You can delete all local data by clearing the app’s storage or uninstalling.</p>
+<p>Because we do not run any accounts or servers that hold your data, there is nothing for us to delete on our side. To ask anything about your data, contact us at the email below.</p>
+</section>
+
+<section class="card">
+<h2><span class="icon">📝</span> Changes</h2>
+<p>We may update this policy; the effective date above will change when we do.</p>
+</section>
+
+<section class="card">
+<h2><span class="icon">🎵</span> Music Credits</h2>
+<p>The background music used in Color Sort Journey was created with the assistance of Google Gemini, an AI tool by Google. The music is used for menu and gameplay background ambience.</p>
+</section>
+
+<section class="contact">
+<h2>Have Questions?</h2>
+<p>We're happy to help. Contact us about privacy or your data.</p>
+<a href="mailto:playsupport999@gmail.com">✉ Contact Developer</a>
+</section>
+
+</main>
+
+<footer>
+  <p>Made with care for puzzle lovers 💜</p>
+  <p>© 2026 <strong>Nitin Ji</strong> · Color Sort Journey</p>
+  <p>All rights reserved.</p>
+</footer>
+
+</body>
+</html>
+```
